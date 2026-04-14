@@ -1,0 +1,10 @@
+this is requirements for playwright automation using python
+
+1. create a virtual env
+2. and install the requirements in the newly created virtual env
+
+pytest install command : pip install pytest
+there is plugin for playwright in pytest framework : pip install pytest-playwright
+Install the required browsers: playwright install
+parallel execution : pip install pytest-xdist
+
